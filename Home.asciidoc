@@ -1,0 +1,23 @@
+
+1.	Issue: Basic Game
+a.	Create python file hangman.py
+b.	Ask player for their name
+c.	Respond with Hello Name!
+2.	Issue: Pick the Secret Word
+a.	Create a list of 20ish words for the game to choose from
+b.	Pick a word from the list randomly
+c.	Tell the player how many letters are in the word
+3.	Issue: Display Current Word
+a.	Decide how you are going to store the current state of the game. For example if the word is 7 letters long and the player has correctly chosen “a” and now know that this is the second letter.
+b.	Write a function that takes the current state of the game (in the format you have decided above) and displays it to the player.                               Example:  _ a _ _ _ _ _ _ 
+c.	Test this function with various games states. Different lengths of words with different known values. You might want to write the test code in a separate file.
+4.	Issue: Ask Player for Letter: Just ask once at this point. Tell them if they were correct and display the current state of the word.
+5.	Issue: Limit number of guesses: Decide how many lives a player is going to be allowed to have. Let them know there current number of lives at the start and after each letter. Add to code to ask them for letters until they run out of lives. Remember that if they get a correct letter they don’t lose a life!
+6.	Issue: Non repeating letters: Don’t let a player choose a letter they have previously chosen
+7.	Issue: Word Completion: After each letter, check whether the player has completed the word. If so end the game.
+8.	Issue: Run out of Lives: If the player runs out of lives display a message.
+9.	Issue: Play Again: After a game has finished ask the player if they want to play again.
+10.	Issue: Add error checking – what happens if the player inputs a value you don’t expect? E.g a number or word instead of a single letter. Make sure the program doesn’t crash.
+11.	(Optional) Issue: Display ascii art hangman after each guess
+
+
